@@ -1,0 +1,49 @@
+{
+    "incident_id": "NB-CTI-001",
+    "created_at": "2026-12-04T20:12:27.145159+00:00",
+    "source": "Local Helix workflow simulation",
+    "detection": "NorthByte_Malicious_Java_Sample /tmp/helix-test.txt",
+    "file_scanned": "/tmp/helix-test.txt",
+    "sha256": "8828061d6f519407511eed2f0d493550b66b0f4dfe7900a284bba7367061d463",
+    "file_type": "JAR",
+    "virustotal": {
+        "malicious": 3,
+        "suspicious": 0,
+        "undetected": 42,
+        "reputation": -12,
+        "names": [
+            "y47tug.exe",
+            "Gooba-Client-1.21.11.jar"
+        ]
+    },
+    "malicious_vendor_detections": [
+        {
+            "vendor": "Kingsoft",
+            "result": "Win32.Troj.Undef.a"
+        },
+        {
+            "vendor": "Avast-Mobile",
+            "result": "FileRepMalware [Drp]"
+        },
+        {
+            "vendor": "Tencent",
+            "result": "Java.Trojan.Agent.Majl"
+        }
+    ],
+    "status": "New",
+    "environment": "Local simulation",
+    "mitre_attack": [
+        {
+            "technique_id": "T1027",
+            "technique_name": "Obfuscated Files or Information",
+            "evidence": "VirusTotal tag: obfuscated",
+            "assessment": "Tentative"
+        },
+        {
+            "technique_id": "T1622",
+            "technique_name": "Debugger Evasion",
+            "evidence": "VirusTotal tag: detect-debug-environment",
+            "assessment": "Tentative"
+        }
+    ]
+}

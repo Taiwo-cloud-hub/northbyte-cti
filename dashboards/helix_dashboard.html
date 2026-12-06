@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>NorthByte SOC Dashboard</title>
+<style>
+body {font-family:Arial;background:#eef2f7;margin:30px;color:#172033}
+h1 {color:#17365d}
+.cards {display:flex;gap:15px;flex-wrap:wrap}
+.card {background:white;padding:22px;border-radius:10px;
+        min-width:150px;box-shadow:0 2px 6px #ccd}
+.value {font-size:28px;font-weight:bold;color:#176b87}
+table {width:100%;background:white;border-collapse:collapse;margin-bottom:25px}
+th,td {padding:12px;border:1px solid #ddd;text-align:left}
+th {background:#17365d;color:white}
+section {margin-top:30px}
+.small {color:#667085}
+</style>
+</head>
+<body>
+<h1>NorthByte SOC Dashboard</h1>
+<p class="small">Local Helix workflow simulation | Incident NB-CTI-001</p>
+
+<div class="cards">
+<div class="card">YARA detections<div class="value">1</div></div>
+<div class="card">Malicious detections<div class="value">3</div></div>
+<div class="card">Suspicious<div class="value">0</div></div>
+<div class="card">Incident status<div class="value">New</div></div>
+<div class="card">MITRE candidates<div class="value">2</div></div>
+</div>
+
+<section>
+<h2>VirusTotal vendor results</h2>
+<table>
+<tr><th>Vendor</th><th>Detection</th></tr>
+<tr><td>Kingsoft</td><td>Win32.Troj.Undef.a</td></tr><tr><td>Avast-Mobile</td><td>FileRepMalware [Drp]</td></tr><tr><td>Tencent</td><td>Java.Trojan.Agent.Majl</td></tr>
+</table>
+</section>
+
+<section>
+<h2>MITRE ATT&CK candidate techniques</h2>
+<table>
+<tr><th>Technique ID</th><th>Technique</th><th>Assessment</th></tr>
+<tr><td>T1027</td><td>Obfuscated Files or Information</td><td>Tentative</td></tr><tr><td>T1622</td><td>Debugger Evasion</td><td>Tentative</td></tr>
+</table>
+</section>
+
+<section>
+<h2>Incident information</h2>
+<p><b>SHA-256:</b> 8828061d6f519407511eed2f0d493550b66b0f4dfe7900a284bba7367061d463</p>
+<p><b>File type:</b> JAR</p>
+<p><b>Reputation:</b> -12</p>
+<p><b>Environment:</b> Local simulation</p>
+</section>
+</body>
+</html>

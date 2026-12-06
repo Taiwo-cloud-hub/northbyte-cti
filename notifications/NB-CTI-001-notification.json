@@ -1,0 +1,9 @@
+{
+    "notification_type": "SOC incident alert",
+    "created_at": "2026-12-04T20:12:27.271985+00:00",
+    "delivery_status": "Simulated - not sent",
+    "recipient": "SOC distribution list (not configured)",
+    "incident_id": "NB-CTI-001",
+    "subject": "New malware detection - NorthByte",
+    "message": "YARA detected a matching file.\nIncident: NB-CTI-001\nSHA-256: 8828061d6f519407511eed2f0d493550b66b0f4dfe7900a284bba7367061d463\nVirusTotal malicious detections: 3\nIncident status: New"
+}
